@@ -35,7 +35,7 @@ To move the obstacles across the screen, we chose to send a pulse to our obstacl
 
 For collisions, we wrote a separate collide module to determine when the player collides with an obstacle. We sent the pixel location of s0, s1, s2, and s3 for each obstacle and the pixel location of the player into the collide module. Then through the use of multiple if statements, the location of the player and the locations of the obstacles are checked to if they correspond to the same pixel. If this happens, a lose signal is outputted from this module. In our top level module, a small always block with an if statement determines when to send the lose signal to the display module to draw the loser screen. This is used to keep the lose signal on past when the collision occurs.
 
-![]([Imgur](https://i.imgur.com/5x1JFG7.png))
+![](https://i.imgur.com/5x1JFG7s.png)
 
 ### Obstacle Generation
 From the beginning we wanted our obstacles to be random and each game to be different from the last. To achieve this we built a linear feedback shift register (LFSR) to generate pseudorandom numbers. These pseudorandom numbers are then used to decide where each obstacle will be located vertically as it comes across the screen as well as what kind of shape the obstacle will be. To generate the obstacles that the player is meant to dodge we created a module that takes the random numbers for the location and the shape and creates the necessary object on the screen. The module is also responsible for keeping track of the obstacles’ coordinates. 

@@ -89,8 +89,8 @@ For our game to run it takes many small pieces all working together and communic
 This project taught us more than any project so far, how to design and engineer something from start to finish, going from just some ideas on a piece of paper to a full fledged final project. In total it took us about 75 hours to go from our first bits of code to a finished working game, which for us is more than we have ever had to do for one project. Even though the size and intricacy of the game is modest compared to what is possible on an FPGA, it did well to teach us how to design something that to us is very large in scale.
 
 ### Citations
-We referenced gitHub user heatonbe's [Verilog code](https://github.com/heatonbe/simonSays_FPGA_DE2-115_Verilog/blob/master/vgaInstructable%20-%20MASTER%20-%202.11.15/simonSaysVGA.v) for his Simon game to implement and understand the VGA. You can see this on lines 80-92 and lines 154-189 in our verilog (.v) file.
+We referenced GitHub user heatonbe's [Verilog code](https://github.com/heatonbe/simonSays_FPGA_DE2-115_Verilog/blob/master/vgaInstructable%20-%20MASTER%20-%202.11.15/simonSaysVGA.v) for his Simon game to implement and understand the VGA. You can see this on lines 80-92 and lines 154-189 in our Verilog (.v) file.
 
-For our taps on our LFSR we referenced Roy Ward and Tim Molteno's [Table of Linear Feedback Shift Registers](http://courses.cse.tamu.edu/walker/csce680/lfsr_table.pdf). You can see this on line 999 of our verilog (.v) file.
+For our taps on our LFSR we referenced Roy Ward and Tim Molteno's [Table of Linear Feedback Shift Registers](http://courses.cse.tamu.edu/walker/csce680/lfsr_table.pdf). You can see this on line 999 of our Verilog (.v) file.
 
 

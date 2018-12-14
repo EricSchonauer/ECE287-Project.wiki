@@ -45,6 +45,15 @@ To do these things we built the obstacle module as a finite state machine so tha
 
 ![](https://i.imgur.com/vdLtGDM.png)
 
+1. Position/Shape are set and the first time through the finite state machine
+2. Position/Shape are set but not the first time through the finite state machine
+3. If 1 or 2 is not true
+4. Delay time for the object is reached
+5. Delay time has not been reached
+6. Object has moved off the screen
+7. Object is still moving across the screen
+
+
 
 ### The Linear Feedback Shift Register (LFSR)
 For the LFSR in our game we built a module that could be instantiated as many times as needed for each object. In the end we decided on using one LFSR per each object with the pseudorandom number to generate the shape and the number to generate the position of the obstacle coming from the same LFSR. The shift register shifted to generate a new number not on the 50 MHz clock but on a pulse from the corresponding obstacle module so that it gave a new random number only when needed. This way every random number is used and no numbers are skipped to increase randomness and not allow for the same few random numbers of an LFSR to be used over and over again.

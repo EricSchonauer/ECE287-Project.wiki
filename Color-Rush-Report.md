@@ -42,6 +42,10 @@ From the beginning we wanted our obstacles to be random and each game to be diff
 
 To do these things we built the obstacle module as a finite state machine so that it can change states according to what each obstacle needs to do. These are things such as when the object has passed the left edge of the screen and needs to be reset, or when the new random number should be grabbed. To ensure that all the obstacles are not aligned at any point (making it impossible to not lose) we added a delay to each instantiation of the obstacle module. So at the start of a given game there is a delay between each obstacle before the next one will come across the screen, helping to keep the objects spread out. Each independent obstacle you see on screen is just one instantiation of this obstacle module.
 
+
+![](https://i.imgur.com/vdLtGDM.png)
+
+
 ### The Linear Feedback Shift Register (LFSR)
 For the LFSR in our game we built a module that could be instantiated as many times as needed for each object. In the end we decided on using one LFSR per each object with the pseudorandom number to generate the shape and the number to generate the position of the obstacle coming from the same LFSR. The shift register shifted to generate a new number not on the 50 MHz clock but on a pulse from the corresponding obstacle module so that it gave a new random number only when needed. This way every random number is used and no numbers are skipped to increase randomness and not allow for the same few random numbers of an LFSR to be used over and over again.
 

@@ -1,6 +1,8 @@
 # Color Rush Report
 Color Rush is an infinite runner coded in Verilog and run on the Altera DE2-115 FPGA. It was created by Eric Schonauer and Jacob Huff for the ECE 287 final project at Miami University.
 
+[Link to our YouTube Video](https://youtu.be/CCelCE-7G54)
+
 ## Background
 ### Infinite Runner Games
 An infinite runner game can be classified as any game where the player avoids obstacles and works towards staying alive. Today, popular infinite runner games such as Flappy Bird and Temple Run allow the user to play as a bird or adventurer. In Flappy Bird, users fly through a series of pipes while tapping the screen to make the bird fly upwards or downwards in order to fly through the pipe openings. In Temple Run, users jump over obstacles, slide under obstacles, and move left and right in order to escape from the temple while collecting coins. In both of them the player’s main objective is to avoid the obstacles for as long as they can.
@@ -82,5 +84,3 @@ For our game to run it takes many small pieces all working together and communic
 
 This project taught us more than any project so far, how to design and engineer something from start to finish, going from just some ideas on a piece of paper to a full fledged final project. In total it took us about 75 hours to go from our first bits of code to a finished working game, which for us is more than we have ever had to do for one project. Even though the size and intricacy of the game is modest compared to what is possible on an FPGA, it did well to teach us how to design something that to us is very large in scale.
 
-
-[Link to our YouTube Video](https://youtu.be/CCelCE-7G54)

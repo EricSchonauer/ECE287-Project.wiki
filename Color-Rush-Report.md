@@ -14,6 +14,10 @@ With the grid system in place, our game looked geometric and similar to graph pa
 
 Additionally, a score counter displayed on the seven segment displays of the FPGA show the score of the user. As the user continues to move the player around and avoid obstacles, the score constantly increases. When the game ends and the player collides with an obstacle, the final score of the user is displayed on the seven segment displays.
 
+
+![](https://i.imgur.com/HabqzOY.jpg)
+
+
 ## How to Play the Game
 To start the game flip the start switch (SW0). As soon as the switch is flipped, the game will start and you can start moving and dodging obstacles using the four buttons. The obstacles will move from the right side of the screen to the left and will slowly speed up the longer you successfully dodge them. Once you strike an obstacle the word “LOSER” will display on the screen. To play again you simply flip the start switch down and back up.
 

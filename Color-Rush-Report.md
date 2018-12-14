@@ -72,4 +72,4 @@ For our game to run it takes many small pieces all working together and communic
 
 This project taught us more than any project so far, how to design and engineer something from start to finish, going from just some ideas on a piece of paper to a full fledged final project. In total it took us about 75 hours to go from our first bits of code to a finished working game, which for us is more than we have ever had to do for one project. Even though the size and intricacy of the game is modest compared to what is possible on an FPGA, it did well to teach us how to design something that to us is very large in scale.
 
-
+![](https://youtu.be/CCelCE-7G54)

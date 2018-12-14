@@ -49,6 +49,8 @@ To make sure that our random numbers didn’t tend towards a pattern or not appe
 
 So that every game could be different it was necessary to seed the LFSR’s with different starting states for each game. This was achieved by having a counter start upon the game start that cycles through at the rate of the 50 MHz clock. When the player makes his/her first move the value of the counter is collected and transmuted differently for every LFSR instantiation so that each register has a different seed. Using this technique, it would be nearly impossible to recreate any given game.
 
+![](https://i.imgur.com/Eiw8qOM.png)
+
 ### Scoring
 In Color Rush the score increases as you play, eventually stopping as you lose. To keep track of score as well as how it should be displayed on the seven-segment displays we built a finite state machine. This FSM makes sure that the score only counts once the game has started running as well as making sure to stop it from increasing once the game ends. Since the displays are displaying decimal numbers and not binary numbers, it was necessary to create states to decide when a number should be carried to the next place over so that it counts up correctly. We wanted the score to increase faster as the game sped up so that the points earned reflected the increase in game difficulty, and so we synced the score counter to the same pulse that the obstacle movement was based on.
 
